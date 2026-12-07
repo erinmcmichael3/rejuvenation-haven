@@ -113,8 +113,8 @@ nav h1 {
 
 #nav-menu {
     position: absolute;
-    top: 40px;
-    right: 0;
+    top: 45px;
+    right: -45px;
 }
 
 #nav-menu ul li a {
@@ -128,7 +128,7 @@ nav h1 {
 	text-transform:uppercase;
 	text-align:right;
 	width: 100px;
-    padding: 5px;
+    padding: 5px 10px;
     background-image: url(spa-final-images/random_grey_variations.webp);
 }
 
